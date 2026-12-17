@@ -7,7 +7,7 @@ import './Hero.css'
 
 const Hero = () => {
   const [history, setHistory] = useState([
-    { type: 'output', text: 'Loading user profile: ayoob-devops...' },
+    { type: 'output', text: 'Loading user profile: shiva sajjanar...' },
     { type: 'output', text: 'Type "help" to see available commands.' }
   ])
   const [inputVal, setInputVal] = useState('')
@@ -25,7 +25,7 @@ const Hero = () => {
   ]
 
   const resumeLink =
-    '/Ayoob Devops Resume.pdf'
+    '/Shiva Devops Resume.pdf'
 
   const handleCommand = (cmd) => {
     const trimmedCmd = cmd.trim().toLowerCase()
@@ -47,7 +47,7 @@ const Hero = () => {
         ]
         break
       case 'whoami':
-        response = [{ type: 'output', text: 'Ayoob K Ibrahim - Aspiring DevOps Engineer | Ex-Flutter Developer' }]
+        response = [{ type: 'output', text: 'Shiva Sajjanar - Aspiring DevOps Engineer' }]
         break
       case 'about':
         response = [{ type: 'output', text: 'DevOps Enthusiast & Software Engineer. Passionate about automating infrastructure, CI/CD pipelines, and building scalable cloud-native solutions.' }]
@@ -56,7 +56,7 @@ const Hero = () => {
         response = [{ type: 'output', text: 'Docker • Kubernetes • AWS • Terraform • Jenkins • Linux • Python • Bash • Git • ArgoCD • Ansible • Prometheus • Grafana • ELK Stack' }]
         break
       case 'contact':
-        response = [{ type: 'output', text: 'Email: ayoobkibrahim01@gmail.com' }]
+        response = [{ type: 'output', text: 'Email: sajjanaras@gmail.com' }]
         break
       case 'resume':
         window.open(resumeLink, '_blank')
@@ -107,11 +107,10 @@ const Hero = () => {
   }
 
   const socialLinks = [
-    { icon: FiGithub, href: 'https://github.com/Ayoobkibrahim', label: 'GitHub' },
-    { icon: FiLinkedin, href: 'https://www.linkedin.com/in/ayoob-k-ibrahim/', label: 'LinkedIn' },
-    { icon: FaXTwitter, href: 'https://x.com/ayoobkibrahim', label: 'X' },
-    { icon: FaMedium, href: 'https://medium.com/@AYOOB_KI', label: 'Medium' },
-    { icon: FiMail, href: 'mailto:ayoobkibrahim01@gmail.com', label: 'Email' },
+    { icon: FiGithub, href: 'https://github.com/Shiva-Sajjanar', label: 'GitHub' },
+    { icon: FiLinkedin, href: 'http://www.linkedin.com/in/shivu-sajjanar', label: 'LinkedIn' },
+    { icon: FaXTwitter, href: 'http://www.linkedin.com/in/shivu-sajjanar', label: 'X' },
+    { icon: FiMail, href: 'mailto:sajjanaras@gmail.com', label: 'Email' },
   ]
 
   return (
@@ -128,7 +127,7 @@ const Hero = () => {
 
           <h1 className="hero-title">
             <span className="hero-greeting">Hello, I'm</span>
-            <span className="hero-name">Ayoob K Ibrahim</span>
+            <span className="hero-name">SHIVA SAJJANAR</span>
           </h1>
 
           <div className="hero-role">

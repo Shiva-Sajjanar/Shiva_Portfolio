@@ -73,3 +73,9 @@
         text-align: center;
     }
 }
+.edu-result {
+    color: #00e5ff;
+    font-weight: 600;
+    margin-top: 8px;
+    font-size: 0.95rem;
+}

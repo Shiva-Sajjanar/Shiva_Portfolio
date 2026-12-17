@@ -8,11 +8,10 @@ const Footer = () => {
   const currentYear = new Date().getFullYear()
 
   const socialLinks = [
-    { icon: FiGithub, href: 'https://github.com/Ayoobkibrahim', label: 'GitHub' },
-    { icon: FiLinkedin, href: 'https://www.linkedin.com/in/ayoob-k-ibrahim/', label: 'LinkedIn' },
-    { icon: FiMail, href: 'mailto:ayoobkibrahim01@gmail.com', label: 'Email' },
-    { icon: FaXTwitter, href: 'https://x.com/ayoobkibrahim', label: 'X' },
-    { icon: FaMedium, href: 'https://medium.com/@AYOOB_KI', label: 'Medium' },
+    { icon: FiGithub, href: 'https://github.com/Shiva-Sajjanar', label: 'GitHub' },
+    { icon: FiLinkedin, href: 'http://www.linkedin.com/in/shivu-sajjanar', label: 'LinkedIn' },
+    { icon: FiMail, href: 'mailto:sajjanaras@gmail.com', label: 'Email' },
+    { icon: FaXTwitter, href: 'http://www.linkedin.com/in/shivu-sajjanar', label: 'X' },
   ]
 
   const scrollToTop = () => {
@@ -84,7 +83,7 @@ const Footer = () => {
 
         <div className="footer-bottom">
           <p className="copyright">
-            &copy; {currentYear} Ayoob K Ibrahim. Made with{' '}
+            &copy; {currentYear} Shiva Ashok Sajjanar. Made with{' '}
             <motion.span
               className="heart"
               animate={{ scale: [1, 1.2, 1] }}

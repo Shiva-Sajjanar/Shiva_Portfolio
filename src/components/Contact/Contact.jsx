@@ -26,15 +26,15 @@ const Contact = () => {
   }, [status.message])
 
   const contactInfo = [
-    { icon: FiMail, label: 'Email', value: 'ayoobkibrahim01@gmail.com', href: 'mailto:ayoobkibrahim01@gmail.com' },
-    { icon: FiMapPin, label: 'Location', value: 'Kerala, India', href: null },
-    { icon: FiPhone, label: 'Phone', value: '+91 6238908818', href: 'tel:+916238908818' },
+    { icon: FiMail, label: 'Email', value: 'sajjanaras@gmail.com', href: 'mailto:sajjanaras@gmail.com' },
+    { icon: FiMapPin, label: 'Location', value: 'Bangalore, India', href: null },
+    { icon: FiPhone, label: 'Phone', value: '+91 9742953067', href: 'tel:+919742953067' },
   ]
 
   const socialLinks = [
-    { icon: FiGithub, href: 'https://github.com/Ayoobkibrahim', label: 'GitHub' },
-    { icon: FiLinkedin, href: 'https://www.linkedin.com/in/ayoob-k-ibrahim/', label: 'LinkedIn' },
-    { icon: FaXTwitter, href: 'https://x.com/ayoobkibrahim', label: 'X' }
+    { icon: FiGithub, href: 'https://github.com/Shiva-Sajjanar', label: 'GitHub' },
+    { icon: FiLinkedin, href: 'http://www.linkedin.com/in/shivu-sajjanar', label: 'LinkedIn' },
+    { icon: FaXTwitter, href: 'http://www.linkedin.com/in/shivu-sajjanar', label: 'X' }
   ]
 
   const handleChange = (e) => {
